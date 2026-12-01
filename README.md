@@ -1,3 +1,5 @@
+![Laravel Rust Brazil Holidays](banners/laravel-rust-brazil-holidays.png)
+
 # Laravel Rust Brazil Holidays
 
 Brazilian national holidays and business-day math for [Laravel for Rust](https://laravel.com/rust).
