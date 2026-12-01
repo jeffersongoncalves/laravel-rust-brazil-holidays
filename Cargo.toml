@@ -1,0 +1,16 @@
+[package]
+name = "laravel-rust-brazil-holidays"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+description = "Brazilian national holidays and business-day math for Laravel for Rust."
+license = "MIT"
+repository = "https://github.com/jeffersongoncalves/laravel-rust-brazil-holidays"
+keywords = ["laravel", "brazil", "holidays", "business-days"]
+categories = ["date-and-time"]
+
+[dependencies]
+laravel-rust = { version = "0.1.3", default-features = false }
+
+[dev-dependencies]
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
