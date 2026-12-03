@@ -2,6 +2,10 @@
 
 # Laravel Rust Brazil Holidays
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-brazil-holidays?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-brazil-holidays/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-brazil-holidays/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-brazil-holidays/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-brazil-holidays?style=flat-square)](LICENSE.md)
+
 Brazilian national holidays and business-day math for [Laravel for Rust](https://laravel.com/rust).
 Rust port of [jeffersongoncalves/laravel-brazil-holidays](https://github.com/jeffersongoncalves/laravel-brazil-holidays).
 
