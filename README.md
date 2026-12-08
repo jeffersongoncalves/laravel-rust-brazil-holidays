@@ -15,7 +15,7 @@ Rust port of [jeffersongoncalves/laravel-brazil-holidays](https://github.com/jef
 
 ```toml
 [dependencies]
-laravel-rust-brazil-holidays = { git = "https://github.com/jeffersongoncalves/laravel-rust-brazil-holidays" }
+laravel-rust-brazil-holidays = "0.2"
 ```
 
 Register the provider in `src/app.rs`:
