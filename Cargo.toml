@@ -1,5 +1,5 @@
 [package]
-name = "laravel-rust-brazil-holidays"
+name = "jeffersongoncalves-laravel-rust-brazil-holidays"
 version = "0.2.0"
 edition = "2024"
 rust-version = "1.99"
@@ -8,6 +8,9 @@ license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-brazil-holidays"
 keywords = ["laravel", "brazil", "holidays", "business-days"]
 categories = ["date-and-time"]
+
+[lib]
+name = "laravel_rust_brazil_holidays"
 
 [dependencies]
 laravel-rust = { version = "0.2.0", default-features = false }
