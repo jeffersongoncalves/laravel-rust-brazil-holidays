@@ -100,8 +100,7 @@ fn adds_and_subtracts_business_days_skipping_weekends_and_holidays() {
 
 #[tokio::test]
 async fn provider_registers_the_service_from_config() {
-    let mut env = Env::default();
-    env.set(vec![(
+    let env = Env::from_iter::<Vec<(String, String)>>(vec![(
         "BRAZIL_HOLIDAYS_INCLUDE_OPTIONAL".into(),
         "true".into(),
     )]);
